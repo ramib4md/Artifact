@@ -1,5 +1,5 @@
 def main(): 
-    print('hello github')
+    print('hello from rami25')
 
 if __name__ == '__main__':
     main()
